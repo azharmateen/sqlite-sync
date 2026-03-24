@@ -1,5 +1,8 @@
 # sqlite-sync
 
+[![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-blue?logo=anthropic&logoColor=white)](https://claude.ai/code)
+
+
 **Firebase but SQL.** Distributed SQLite with automatic P2P sync.
 
 Wrap any SQLite database with change tracking and real-time sync via WebSocket. Every INSERT, UPDATE, and DELETE is captured in a changelog and replicated to all connected peers through a lightweight sync server. Includes conflict resolution, optional AES-256 encryption at rest, and a CLI for server management.
